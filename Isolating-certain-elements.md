@@ -1,12 +1,12 @@
-Most core shaders contain a `vertexDistance` input variable that indicates the amount of blocks from the player. Some shaders also affect items in inventories or other components in GUIs. To prevent customized shaders from altering these parts, you could exclude customized code based on this distance value. The exact values seem to change based on resolution, so excluding anything with a `vertexDistance` of above 800 should be good to exclude all GUI parts, without affecting in-world visuals (up to 50 chunks). The following distances were discovered for a 1080p screen:
+大多数核心着色器包含一个 `vertexDistance` 输入变量，用于表示距离玩家的方块数量。一些着色器还会影响物品栏中的物品或其他 GUI 组件。为了防止自定义着色器改变这些部分，可以基于该距离值排除自定义代码。由于具体的值似乎会根据分辨率变化，所以排除 `vertexDistance` 大于 800 的部分应该能够避免影响所有 GUI 部分，同时不影响游戏世界中的视觉效果（最多 50 个区块）。以下是在 1080p 屏幕下发现的距离值：
 
 ### GUI
-* Advancement pop-out icons: 1450 - 1550,
-* Items that are being moved between slots: 1600 - 1750,
-* Items in inventory: 1750 - 1825,
-* Advancement icons: 1825 - 1875,
-* Items in hotbar: 1875 - 1950,
-* Player doll in inventory: 1950 - 2000.
+* 成就弹出图标：1450 - 1550，
+* 正在移动的物品：1600 - 1750，
+* 背包中的物品：1750 - 1825，
+* 成就图标：1825 - 1875，
+* 热条中的物品：1875 - 1950，
+* 背包中的玩家模型：1950 - 2000。
 
-### Other
-* Stars in the sky: ~100. Needs more testing to find more exact values?
+### 其他
+* 天空中的星星：~100。需要更多测试来找到更精确的值？

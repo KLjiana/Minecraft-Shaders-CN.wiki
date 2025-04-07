@@ -1,15 +1,19 @@
-# Welcome to the Minecraft Shaders guide!
-Here, you'll be able to find which shaders do what, with visual examples to help. Look at the sidebar or down below to navigate.
-This wiki is a bit old - you can find a link to a newer one, which you can actually contribute to by pull-requesting this time, [here](https://github.com/McTsts/Minecraft-Shaders-Wiki)! The new one has a bit of extra information, but I believe there are still a few things that are only on this one.
+# 欢迎来到Minecraft着色器指南
+在这里，你可以通过可视化例子来帮助你发现着色器做了什么。查看侧边栏或下方链接进行导航。
+这个wiki有点旧 —— 你可以找到一个指向较新 wiki 的链接，而这一次、你可以通过提交PR来参与了，[在这里](https://github.com/McTsts/Minecraft-Shaders-Wiki)！新版本提供了更多信息，但有些内容可能仍然只存在于这个版本里。
 
-# Core Shaders
-This section covers what core shaders there are and a few things you can do with them.
-### [List of Core Shaders](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Core-Shaders)
-### [Uniforms](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Uniforms)
-### [Includes](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Includes)
-### [Isolating certain elements](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Isolating-certain-elements)
+# 核心着色器
+本节将讲解核心着色器的种类，以及它们的一些常见用途。
+### [核心着色器列表](Core-Shaders.md)
+### [Uniforms](Uniforms.md)
+### [Includes](Includes.md)
+### [隔离特定元素](Isolating-certain-elements.md)
 
-# Utilities and Examples
-This section contains a few categorized utilities which can also serve as examples of concepts explained above.
-### [Light](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Light-Utilities)
-### [Community-Made](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Community-Utilities)
+# 实用工具与使用示例
+本节包含一些分类过的实用工具，它们也可以作为解释上述概念的示例。
+### [光照](Light-Utilities.md)
+### [社区制作](Community-Utilities.md)
+
+# 友情链接
+本节列出了一些与着色器有关的链接，帮助初学者更好认识着色器。
+### [MinecraftWiki 着色器](https://zh.minecraft.wiki/w/%E7%9D%80%E8%89%B2%E5%99%A8)
