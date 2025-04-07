@@ -16,6 +16,7 @@
 
 # 友情链接
 本节列出了一些与着色器有关的链接，帮助初学者更好认识着色器。
+### [Minecraft-Shaders（本文的原译文）](https://github.com/ShockMicro/Minecraft-Shaders/wiki)
 ### [LearnOpenGL-CN 着色器](https://learnopengl-cn.readthedocs.io/zh/latest/01%20Getting%20started/05%20Shaders/)
 ### [MinecraftWiki 着色器](https://zh.minecraft.wiki/w/%E7%9D%80%E8%89%B2%E5%99%A8)
 ### [Minecraft 图形学社区文档](https://docs.minegraph.cn/home.html)
